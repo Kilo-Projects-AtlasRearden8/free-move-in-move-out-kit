@@ -1,0 +1,10 @@
+{
+  "name": "free-move-in-move-out-kit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Free printable kit for renters: move-in checklist, condition & repair log, and landlord notice templates.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}

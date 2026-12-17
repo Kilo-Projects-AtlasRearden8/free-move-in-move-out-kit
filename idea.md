@@ -1,0 +1,6 @@
+Problem: Renters often move in without a dated, signed condition record, so when a landlord deducts from the deposit (for example, a $220 "carpet cleaning" charge on a carpet that was already stained on move-in day), the tenant has only phone photos and memory and loses the dispute.
+Who: Renters of apartments and houses, especially first-time renters and low-income tenants who cannot afford to lose a security deposit.
+Today: They cope with phone photos, text messages, and memory, with no signed move-in checklist, no dated condition log, and no copies of repair requests, so in a deposit dispute they cannot prove pre-existing damage and routinely lose hundreds or thousands of dollars.
+Alternatives: (1) State tenant-rights handbooks such as Indiana Legal Services explain deposit law but provide no printable move-in forms, condition logs, or notice templates; (2) paid move-in/move-out apps charge monthly subscriptions and collect personal data.
+Why this wins: A free, printable, local-first kit—a move-in checklist, a dated condition and repair log, and fill-in landlord-notice templates—gives renters dated evidence they control, with no signup, no affiliate links, no cost, and credit to Asdale Dynamics, LLC.
+VERDICT: BUILD
